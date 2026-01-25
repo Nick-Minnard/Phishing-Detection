@@ -63,7 +63,6 @@ If you encounter a version mismatch with scikit‑learn, ensure you’re on a re
 ## Repository Contents
 - `Phishing Detection Nick Minnard.ipynb` — main analysis and modeling notebook
 - `Phishing Detection Nick Minnard.html` — exported HTML of the notebook
-- `Phishing Detection Ego Check.ipynb` — auxiliary notebook
 - `dalib.py` — small helper plotting/metrics utilities
 - `Phishing_Email.csv` — dataset (large file; may be ignored by Git depending on settings)
 
